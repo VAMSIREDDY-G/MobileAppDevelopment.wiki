@@ -1,17 +1,17 @@
-## **** ICP 8 ****
+**** ICP 8 ****
 ICP Group:  8
 Name :- Vamsi Gottugundala
 Email:- vgymc@umsystem.edu
 
-## **** My Patner ****
+**** My Patner ****
 Name:- Preethi Mondem
 Email:- pmt4h@umsystem.edu
 partner repository:- 
 
-## **** My report, video and source code links ****
+**** My report, video and source code links ****
 
 report link:-
-video link:-
+video link:- https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=91ffeecd-42e3-45a8-9657-adcb012e9d33
 source link:-
 
 In this ICP we have created a basic Login application and we used Java programming language to develop the application.
