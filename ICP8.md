@@ -13,7 +13,7 @@ Name:- Preethi Mondem
 
 Email:- pmt4h@umsystem.edu
 
-partner repository:- 
+partner repository:- https://github.com/UMKC-APL-WebMobileProgramming/ICP8-PreethiMondem/tree/main/HelloWorldApp
 
 
 **** My report, video and source code links ****
