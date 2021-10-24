@@ -66,6 +66,7 @@ Now we entered the correct login credentials.
 
 ![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP8DocImages/logindetails.PNG)
 
+
 After clicking the login button it will navigate to Home Screen(HomeActivity). 
 ![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP8DocImages/homescreenPage.PNG)
 
@@ -73,6 +74,7 @@ After clicking the login button it will navigate to Home Screen(HomeActivity).
 When we click the logout button it will navigate to login screen(Mainactivity)
 
 ![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP8DocImages/afterlogout.PNG)
+
 
 Now we entered wrong credentials .
 
