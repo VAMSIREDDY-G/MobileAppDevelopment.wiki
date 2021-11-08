@@ -1,6 +1,6 @@
 
 
-## In this project we have created a simple application which displays list of earthquakes. We have used an API "earthquake.usgs.gov" to get the data of earthquake's. And we used RESTFUL Services, Adapter, Multi-Threading and Async Task.
+* In this project we have created a simple application which displays list of earthquakes. We have used an API "earthquake.usgs.gov" to get the data of earthquake's. And we used RESTFUL Services, Adapter, Multi-Threading and Async Task.
 
 ### Project directory
 
