@@ -1,3 +1,28 @@
+**** ICP 8 ****
+
+ICP Group:  8
+
+Name :- Vamsi Gottugundala
+
+Email:- vgymc@umsystem.edu
+
+
+**** My Partner ****
+
+Name:- Preethi Mondem
+
+Email:- pmt4h@umsystem.edu
+
+partner repository:- https://github.com/UMKC-APL-WebMobileProgramming/ICP10-PreethiMondem
+
+
+**** My report, video and source code links ****
+
+report link:- https://github.com/VAMSIREDDY-G/MobileAppDevelopment/wiki/ICP-10
+
+video link:- https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c3ef8f9a-546e-4efc-91da-adda005274d5
+
+source link:- https://github.com/UMKC-APL-WebMobileProgramming/ICP10-VAMSIREDDY-G/tree/main/source/EarthquakeApp
 
 
 * In this project we have created a simple application which displays list of earthquakes. We have used an API "earthquake.usgs.gov" to get the data of earthquake's. And we used RESTFUL Services, Adapter, Multi-Threading and Async Task.
