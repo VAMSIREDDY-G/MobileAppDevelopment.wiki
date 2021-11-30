@@ -1,3 +1,27 @@
+ICP Group:  12
+
+Name :- Vamsi Gottugundala
+
+Email:- vgymc@umsystem.edu
+
+
+**** My Partner ****
+
+Name:- Preethi Mondem
+
+Email:- pmt4h@umsystem.edu
+
+partner repository:- https://github.com/UMKC-APL-WebMobileProgramming/ICP12-PreethiMondem
+
+
+**** My report, video and source code links ****
+
+report link:- https://github.com/VAMSIREDDY-G/MobileAppDevelopment/wiki/ICP-12
+
+video link:- https://drive.google.com/drive/folders/13zfxYdWNAYWVF1sCZXIFSUf0_b9Sy3Ba?usp=sharing
+
+source link:- https://github.com/UMKC-APL-WebMobileProgramming/ICP12-VAMSIREDDY-G/tree/main/source
+
 ## Working with SQLite
 
 Functionalities added to the application
