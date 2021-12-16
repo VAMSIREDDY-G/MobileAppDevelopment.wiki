@@ -47,6 +47,18 @@ The notification was displayed
 
 
 
+steps to generate APK file
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Screenshot%20(45).png)
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Screenshot%20(46).png)
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Screenshot%20(47).png)
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Screenshot%20(49).png)
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Screenshot%20(50).png)
+
 
 
  
