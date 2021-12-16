@@ -14,7 +14,11 @@ partner repository:- https://github.com/UMKC-APL-WebMobileProgramming/ICP14-Pree
 
 **** My report, video and source code links ****
 
-report link:- https://github.com/VAMSIREDDY-G/MobileAppDevelopment/wiki/ICP-13
+report link:- https://github.com/VAMSIREDDY-G/MobileAppDevelopment/wiki/ICP-14
+
+video link:- https://drive.google.com/drive/folders/13zfxYdWNAYWVF1sCZXIFSUf0_b9Sy3Ba?usp=sharing
+
+source link:- https://github.com/UMKC-APL-WebMobileProgramming/ICP14-VAMSIREDDY-G/
 
 
 
