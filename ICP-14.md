@@ -1,3 +1,24 @@
+ICP Group: 8
+
+Name :- Vamsi Gottugundala
+
+Email:- vgymc@umsystem.edu
+
+**** My Partner ****
+
+Name:- Preethi Mondem
+
+Email:- pmt4h@umsystem.edu
+
+partner repository:- https://github.com/UMKC-APL-WebMobileProgramming/ICP14-PreethiMondem
+
+**** My report, video and source code links ****
+
+report link:- https://github.com/VAMSIREDDY-G/MobileAppDevelopment/wiki/ICP-13
+
+
+
+
 In this ICP we have created calendar view, display and insert event, displaying notifications, creating APK file.
 
 ## MainActivity file
