@@ -16,7 +16,37 @@ Home page
 
 
 Selecting Different date
+
+
+
 ![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/Output1.png)
+
+
+
+
+By clicking the "+" it will navigate to the page where we can insert events
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/addEventScreen%20.png)
+
+
+
+event is added where time date place was set
+
+
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/setevent.png)
+
+
+
+The notification was displayed
+
+
+
+
+![](https://github.com/VAMSIREDDY-G/MobileAppDevelopment/blob/main/ICP14Docs/notifi.png)
+
+
+
 
 
  
